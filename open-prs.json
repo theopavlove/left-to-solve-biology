@@ -1,0 +1,54 @@
+{
+ "generated_at": "2026-12-10T20:35:30Z",
+ "open": {
+  "ctln-target-free-clique-smallest-counterexample": [
+   {
+    "at": "2026-12-10T20:24:43Z",
+    "by": "thijsmissiaen",
+    "pr": 5
+   },
+   {
+    "at": "2026-12-10T20:32:24Z",
+    "by": "BilgehanDavarci",
+    "pr": 9
+   }
+  ],
+  "ell-graph-suppressors-moran-bd": [
+   {
+    "at": "2026-12-10T20:30:16Z",
+    "by": "brightburrow",
+    "pr": 7
+   }
+  ],
+  "luria-delbruck-dsd-threshold": [
+   {
+    "at": "2026-12-10T20:11:35Z",
+    "by": "ChaloupeMusic",
+    "pr": 4
+   }
+  ],
+  "minimizer-density-lower-bound-dna": [
+   {
+    "at": "2026-12-10T20:02:33Z",
+    "by": "keddy24",
+    "pr": 3
+   }
+  ],
+  "oncolytic-virotherapy-abernathy-conjecture": [
+   {
+    "at": "2026-12-10T20:34:32Z",
+    "by": "brightburrow",
+    "pr": 10
+   }
+  ],
+  "random-rna-max-base-pairs-constant": [
+   {
+    "at": "2026-12-09T22:34:18Z",
+    "by": "0jz",
+    "pr": 2
+   }
+  ]
+ },
+ "repo": "lefttosolve-bio/left-to-solve-biology",
+ "version": 1
+}
